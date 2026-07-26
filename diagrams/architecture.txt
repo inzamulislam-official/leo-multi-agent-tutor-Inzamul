@@ -1,0 +1,21 @@
+[ Student Request / Topic Selection ]
+                 │
+                 ▼
+       ┌───────────────────┐
+       │ Coordinator Agent │ (Manages workflow & delegates)
+       └─────────┬─────────┘
+                 │ (Handoff)
+                 ▼
+       ┌───────────────────┐
+       │  Explainer Agent  │ (Teaches the core concept clearly)
+       └─────────┬─────────┘
+                 │ (Handoff)
+                 ▼
+       ┌───────────────────┐
+       │ Quiz Master Agent │ (Creates structured practice questions)
+       └─────────┬─────────┘
+                 │ (Handoff)
+                 ▼
+       ┌───────────────────┐
+       │  Evaluator Agent  │ (Checks student answers & gives feedback)
+       └───────────────────┘
